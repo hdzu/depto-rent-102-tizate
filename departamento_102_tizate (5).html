@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departamento 102 Tizate - Renta de Lujo en Nayarit</title>
+    <!-- Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display for premium typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght=0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for beach and modern icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .text-glow {
+            text-shadow: 0 4px 12px rgba(0,0,0,0.45);
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ocean: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            600: '#0284c7',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                        sand: {
+                            50: '#fdfbf7',
+                            100: '#fcf6e8',
+                            200: '#f5e3be',
+                            600: '#d97706',
+                            700: '#b45309',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-sand-50 text-slate-800 font-sans antialiased selection:bg-ocean-100">
+
+    <!-- Floating Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glassmorphism border-b border-ocean-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <i class="fa-solid fa-umbrella-beach text-ocean-600 text-2xl"></i>
+                <div>
+                    <span class="font-serif font-bold text-xl tracking-wide text-ocean-900">Depto 102</span>
+                    <span class="font-sans font-medium text-xs tracking-widest text-sand-700 block -mt-1">TIZATE RESIDENCES</span>
+                </div>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
+                <a href="#inicio" class="hover:text-ocean-600 transition">Inicio</a>
+                <a href="#detalles" class="hover:text-ocean-600 transition">Detalles</a>
+                <a href="#galeria" class="hover:text-ocean-600 transition">Galería</a>
+                <a href="#opiniones" class="hover:text-ocean-600 transition">Opiniones</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <button onclick="toggleConfigModal()" class="p-2 text-slate-500 hover:text-ocean-600 hover:bg-ocean-50 rounded-full transition" title="Configurar contacto">
+                    <i class="fa-solid fa-gear text-lg"></i>
+                </button>
+                <a href="#reservar" class="bg-ocean-600 hover:bg-ocean-700 text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 shadow-md shadow-ocean-600/20 hover:shadow-lg hover:shadow-ocean-600/35 flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Reservar Ahora
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative pt-32 pb-24 md:py-48 flex items-center justify-center overflow-hidden bg-slate-900">
+        <div class="absolute inset-0 z-0 overflow-hidden">
+            <img src="image_e0e524.png" alt="Playa de Tizate Residences" class="w-full h-full object-cover opacity-100 filter brightness-100 scale-[1.0] transition-transform duration-700">
+            <div class="absolute inset-0 bg-slate-950/40 backdrop-blur-[1px]"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center text-white">
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-1.5 rounded-full mb-6">
+                <span class="text-sand-200 flex items-center gap-1 text-sm font-semibold">
+                    <i class="fa-solid fa-star"></i> 4.6
+                </span>
+                <span class="w-1 h-1 bg-white/40 rounded-full"></span>
+                <span class="text-xs tracking-wider text-slate-200 font-medium">108 opiniones en Google</span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 text-glow">
+                Departamento 102 <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-200 via-cyan-100 to-amber-100">Tizate Residences</span>
+            </h1>
+
+            <p class="text-lg md:text-xl text-slate-200 max-w-2xl mx-auto mb-8 leading-relaxed font-light text-glow">
+                Disfruta de la alberca infinita, acabados modernos de alta gama y vistas espectaculares en el exclusivo condominio de playa Tizate Residences en Cruz de Huanacaxtle, Nayarit.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#reservar" class="w-full sm:w-auto px-8 py-4 bg-sand-600 hover:bg-sand-700 text-white rounded-full font-bold text-base tracking-wide transition shadow-lg shadow-sand-600/30 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-calendar-check"></i> Reservar Hospedaje
+                </a>
+                <a href="#detalles" class="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/20 text-white rounded-full font-semibold text-base transition backdrop-blur-sm border border-white/20 flex items-center justify-center gap-2">
+                    Explorar Departamento <i class="fa-solid fa-arrow-down text-sm"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 left-0 right-0 w-full overflow-hidden leading-[0]">
+            <svg class="relative block w-full h-[60px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C26.9,8.75,55.05,16.33,83.1,22.08,162.72,38.35,243.6,68,321.39,56.44Z" class="fill-sand-50"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Detailed Info & Amenities -->
+    <section id="detalles" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-ocean-600 font-bold text-xs tracking-widest uppercase">Características Exclusivas</span>
+            <h2 class="font-serif text-3xl md:text-4xl font-bold text-ocean-900 mt-2">Un paraíso equipado con todo lo que necesitas</h2>
+            <div class="w-16 h-1 bg-sand-600 mx-auto mt-4 rounded"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-8">
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-ocean-50/50">
+                    <h3 class="font-serif text-2xl font-bold text-ocean-900 mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-house-chimney text-sand-600"></i> Sobre el Departamento 102
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed mb-6 font-light">
+                        Ubicado en el prestigioso complejo residencial de <strong>Tizate Residences</strong>, este espacioso departamento destaca por sus impecables pisos de diseño, una moderna cocina equipada con barra de cuarzo blanco, carpintería de madera fina y amplias estancias pensadas para brindarte el máximo confort frente al mar.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-6">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-ocean-50 text-ocean-600 flex items-center justify-center">
+                                <i class="fa-solid fa-bed"></i>
+                            </div>
+                            <div>
+                                <span class="block text-xs text-slate-400">Habitaciones</span>
+                                <span class="text-sm font-bold text-slate-700">2 Recámaras + Sofá Cama</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-ocean-50 text-ocean-600 flex items-center justify-center">
+                                <i class="fa-solid fa-bath"></i>
+                            </div>
+                            <div>
+                                <span class="block text-xs text-slate-400">Baños</span>
+                                <span class="text-sm font-bold text-slate-700">2 Baños compl.</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-ocean-50 text-ocean-600 flex items-center justify-center">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+                            <div>
+                                <span class="block text-xs text-slate-400">Capacidad</span>
+                                <span class="text-sm font-bold text-slate-700">Hasta 6 Huéspedes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="p-4 bg-white rounded-xl shadow-sm text-center border border-ocean-50 hover:border-ocean-200 transition">
+                        <i class="fa-solid fa-water-ladder text-2xl text-ocean-600 mb-2 block"></i>
+                        <span class="text-sm font-semibold text-slate-700">Alberca Infinita</span>
+                    </div>
+                    <div class="p-4 bg-white rounded-xl shadow-sm text-center border border-ocean-50 hover:border-ocean-200 transition">
+                        <i class="fa-solid fa-kitchen-set text-2xl text-ocean-600 mb-2 block"></i>
+                        <span class="text-sm font-semibold text-slate-700">Cocina de Lujo</span>
+                    </div>
+                    <div class="p-4 bg-white rounded-xl shadow-sm text-center border border-ocean-50 hover:border-ocean-200 transition">
+                        <i class="fa-solid fa-umbrella-beach text-2xl text-ocean-600 mb-2 block"></i>
+                        <span class="text-sm font-semibold text-slate-700">Acceso a Playa</span>
+                    </div>
+                    <div class="p-4 bg-white rounded-xl shadow-sm text-center border border-ocean-50 hover:border-ocean-200 transition">
+                        <i class="fa-solid fa-shield-halved text-2xl text-ocean-600 mb-2 block"></i>
+                        <span class="text-sm font-semibold text-slate-700">Seguridad 24/7</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right side location highlight card -->
+            <div class="lg:col-span-5">
+                <div class="bg-gradient-to-br from-ocean-900 to-ocean-800 text-white rounded-2xl p-8 shadow-xl relative overflow-hidden">
+                    <div class="absolute -right-16 -bottom-16 w-48 h-48 bg-white/5 rounded-full blur-xl"></div>
+                    <span class="text-sand-200 text-xs tracking-wider uppercase font-semibold">Ubicación Perfecta</span>
+                    <h3 class="font-serif text-3xl font-bold my-3">Cruz de Huanacaxtle, Nayarit</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                        Ubicado a un costado de la Marina Riviera Nayarit en el exclusivo desarrollo de Tizate. Un refugio de serenidad y privacidad a minutos de Sayulita, Punta de Mita y Puerto Vallarta.
+                    </p>
+                    
+                    <div class="space-y-4 border-t border-white/10 pt-6">
+                        <div class="flex gap-3 text-sm">
+                            <i class="fa-solid fa-location-dot text-sand-200 mt-1"></i>
+                            <span>Av. El Tizate 5 El Tizate, 63734 Cruz de Huanacaxtle, Nay.</span>
+                        </div>
+                        <div class="flex flex-col gap-2 mt-2">
+                            <span class="text-xs text-slate-400 block">Teléfonos de Atención:</span>
+                            <div class="flex items-center gap-2 text-sm">
+                                <i class="fa-solid fa-phone text-sand-200"></i>
+                                <span id="label-display-phone1">452 179 2631</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-sm">
+                                <i class="fa-solid fa-phone text-sand-200"></i>
+                                <span id="label-display-phone2">452 172 6468</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://maps.google.com/?q=Av.+El+Tizate+5+El+Tizate,+63734+Cruz+de+Huanacaxtle,+Nay." target="_blank" class="mt-8 w-full bg-white text-ocean-900 hover:bg-slate-100 py-3 rounded-xl font-bold text-center block transition text-sm shadow-md">
+                        <i class="fa-solid fa-map-location-dot"></i> Ver en Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery & Interactive Uploader Section -->
+    <section id="galeria" class="py-20 bg-ocean-50/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-ocean-600 font-bold text-xs tracking-widest uppercase">Experiencia Visual Real</span>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold text-ocean-900 mt-2">Galería del Departamento 102</h2>
+                    <p class="text-slate-500 mt-2 text-sm max-w-lg">
+                        Explora los acabados, amplios espacios de la sala, barra de cocina gourmet y las acogedoras habitaciones reales de tu próxima estancia.
+                    </p>
+                </div>
+            </div>
+
+            <div id="gallery-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Predefined Condo Images (Loaded and rendered via Javascript) -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 z-50 bg-black/95 hidden items-center justify-center p-4">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white text-3xl hover:text-sand-200 transition">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="max-w-4xl max-h-[85vh] flex flex-col items-center">
+            <img id="lightbox-img" src="" alt="Vista ampliada" class="max-w-full max-h-[80vh] rounded-lg object-contain">
+            <p id="lightbox-caption" class="text-slate-300 mt-4 text-center text-sm font-medium px-4"></p>
+        </div>
+    </div>
+
+    <!-- Reviews Section mimicking Google details -->
+    <section id="opiniones" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-ocean-600 font-bold text-xs tracking-widest uppercase font-semibold">Testimonios Reales</span>
+            <h2 class="font-serif text-3xl md:text-4xl font-bold text-ocean-900 mt-2">Opiniones de Google & Huéspedes</h2>
+            <div class="w-16 h-1 bg-sand-600 mx-auto mt-4 rounded"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Left: Google Reviews Summary Sidebar -->
+            <div class="lg:col-span-4 space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <h3 class="font-bold text-lg text-slate-900 mb-1">Depto 102 Tizate</h3>
+                    <p class="text-xs text-slate-400 mb-4">Renta Vacacional de Lujo</p>
+                    
+                    <div class="flex items-center gap-3 mb-6">
+                        <span id="avg-score-big" class="text-5xl font-extrabold text-slate-900">4.6</span>
+                        <div>
+                            <div class="flex text-amber-400 gap-0.5" id="avg-stars-container">
+                                <!-- Generated Dynamically -->
+                            </div>
+                            <span class="text-xs text-slate-500 mt-0.5 block"><span id="reviews-count-big">108</span> opiniones</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2 border-t border-slate-100 pt-6">
+                        <!-- 5 Stars -->
+                        <div class="flex items-center text-xs text-slate-500">
+                            <span class="w-3">5</span>
+                            <div class="flex-1 h-2.5 bg-slate-100 rounded mx-3 overflow-hidden">
+                                <div class="bg-amber-400 h-full" style="width: 78%;"></div>
+                            </div>
+                            <span class="w-8 text-right">78%</span>
+                        </div>
+                        <!-- 4 Stars -->
+                        <div class="flex items-center text-xs text-slate-500">
+                            <span class="w-3">4</span>
+                            <div class="flex-1 h-2.5 bg-slate-100 rounded mx-3 overflow-hidden">
+                                <div class="bg-amber-400 h-full" style="width: 14%;"></div>
+                            </div>
+                            <span class="w-8 text-right">14%</span>
+                        </div>
+                        <!-- 3 Stars -->
+                        <div class="flex items-center text-xs text-slate-500">
+                            <span class="w-3">3</span>
+                            <div class="flex-1 h-2.5 bg-slate-100 rounded mx-3 overflow-hidden">
+                                <div class="bg-amber-400 h-full" style="width: 5%;"></div>
+                            </div>
+                            <span class="w-8 text-right">5%</span>
+                        </div>
+                        <!-- 2 Stars -->
+                        <div class="flex items-center text-xs text-slate-500">
+                            <span class="w-3">2</span>
+                            <div class="flex-1 h-2.5 bg-slate-100 rounded mx-3 overflow-hidden">
+                                <div class="bg-amber-300 h-full" style="width: 2%;"></div>
+                            </div>
+                            <span class="w-8 text-right">2%</span>
+                        </div>
+                        <!-- 1 Stars -->
+                        <div class="flex items-center text-xs text-slate-500">
+                            <span class="w-3">1</span>
+                            <div class="flex-1 h-2.5 bg-slate-100 rounded mx-3 overflow-hidden">
+                                <div class="bg-amber-300 h-full" style="width: 1%;"></div>
+                            </div>
+                            <span class="w-8 text-right">1%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 flex flex-wrap gap-2 justify-center text-xs font-semibold text-slate-600">
+                    <button onclick="window.open('https://maps.google.com/?q=Tizate+Residences', '_blank')" class="flex-1 min-w-[100px] flex items-center justify-center gap-1.5 py-2.5 border border-slate-200 rounded-full hover:bg-slate-50">
+                        <i class="fa-solid fa-globe text-ocean-600"></i> Sitio web
+                    </button>
+                    <button onclick="window.open('https://maps.google.com/?q=Av.+El+Tizate+5+El+Tizate,+63734+Cruz+de+Huanacaxtle,+Nay.', '_blank')" class="flex-1 min-w-[100px] flex items-center justify-center gap-1.5 py-2.5 border border-slate-200 rounded-full hover:bg-slate-50">
+                        <i class="fa-solid fa-diamond-turn-right text-ocean-600"></i> Cómo llegar
+                    </button>
+                    <button onclick="showToast('¡Guardado en tus favoritos!')" class="flex-1 min-w-[100px] flex items-center justify-center gap-1.5 py-2.5 border border-slate-200 rounded-full hover:bg-slate-50">
+                        <i class="fa-regular fa-bookmark text-ocean-600"></i> Guardar
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right: Dynamic Reviews List & Interactive Review Form -->
+            <div class="lg:col-span-8 space-y-6">
+                <div class="bg-gradient-to-r from-ocean-50 to-sand-100/50 p-6 rounded-2xl border border-ocean-100">
+                    <h4 class="font-serif text-lg font-bold text-slate-900 mb-2">¿Te has hospedado en el Departamento 102?</h4>
+                    <p class="text-xs text-slate-500 mb-4">Comparte tu experiencia para ayudar a otros viajeros.</p>
+                    
+                    <form id="add-review-form" onsubmit="submitReview(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-medium text-slate-600 mb-1">Nombre Completo</label>
+                                <input type="text" id="review-name" required placeholder="Ej. Ana Gómez" class="w-full text-sm p-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-ocean-600 bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-600 mb-1">Calificación</label>
+                                <div class="flex items-center gap-1.5 mt-2">
+                                    <input type="hidden" id="review-rating" value="5">
+                                    <div class="flex text-2xl text-slate-300 cursor-pointer" id="rating-stars-picker">
+                                        <i class="fa-solid fa-star text-amber-400" onclick="setRatingPicker(1)"></i>
+                                        <i class="fa-solid fa-star text-amber-400" onclick="setRatingPicker(2)"></i>
+                                        <i class="fa-solid fa-star text-amber-400" onclick="setRatingPicker(3)"></i>
+                                        <i class="fa-solid fa-star text-amber-400" onclick="setRatingPicker(4)"></i>
+                                        <i class="fa-solid fa-star text-amber-400" onclick="setRatingPicker(5)"></i>
+                                    </div>
+                                    <span id="rating-picker-value" class="text-sm font-semibold text-slate-600 ml-2">Excelente (5/5)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-slate-600 mb-1">Tu opinión</label>
+                            <textarea id="review-comment" required rows="3" placeholder="Escribe tu reseña sobre la comodidad, cocina gourmet, las habitaciones..." class="w-full text-sm p-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-ocean-600 bg-white"></textarea>
+                        </div>
+                        <button type="submit" class="bg-ocean-600 hover:bg-ocean-700 text-white font-bold text-sm px-6 py-3 rounded-lg transition inline-flex items-center gap-2 shadow-md">
+                            <i class="fa-solid fa-paper-plane"></i> Publicar Reseña
+                        </button>
+                    </form>
+                </div>
+
+                <div id="reviews-list-container" class="space-y-4">
+                    <!-- Google reviews rendered dynamically -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking & Contact Section -->
+    <section id="reservar" class="py-20 bg-gradient-to-t from-ocean-50 via-sand-50 to-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+                <!-- Contact info panel with double communication channels -->
+                <div class="lg:col-span-5 flex flex-col justify-between bg-white p-8 rounded-2xl shadow-md border border-slate-100">
+                    <div>
+                        <span class="text-ocean-600 font-bold text-xs tracking-widest uppercase">¡Reserva Hoy!</span>
+                        <h2 class="font-serif text-3xl font-bold text-ocean-900 mt-2">¿Tienes preguntas o deseas cotizar fechas?</h2>
+                        <p class="text-slate-600 text-sm mt-4 leading-relaxed font-light">
+                            Contáctanos directamente en cualquiera de nuestras dos líneas de atención rápida. Te responderemos de inmediato para confirmarte tarifas especiales y disponibilidad del Departamento 102.
+                        </p>
+
+                        <div class="mt-8 space-y-6">
+                            <!-- Contact Line 1 -->
+                            <div class="p-4 bg-emerald-50/40 rounded-xl border border-emerald-100">
+                                <span class="text-xs font-bold text-emerald-800 uppercase tracking-widest block mb-2">Línea de Atención 1</span>
+                                <div class="flex flex-wrap gap-2 items-center">
+                                    <a id="wa-btn-1" href="#" target="_blank" class="flex-1 text-center bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5 transition">
+                                        <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp
+                                    </a>
+                                    <a id="phone-btn-1" href="#" class="flex-1 text-center bg-sky-600 hover:bg-sky-700 text-white px-3 py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5 transition">
+                                        <i class="fa-solid fa-phone text-xs"></i> Llamar
+                                    </a>
+                                </div>
+                                <span class="block text-[11px] text-slate-500 mt-2 text-center" id="display-number-label1">452 179 2631</span>
+                            </div>
+
+                            <!-- Contact Line 2 -->
+                            <div class="p-4 bg-amber-50/40 rounded-xl border border-amber-100">
+                                <span class="text-xs font-bold text-amber-800 uppercase tracking-widest block mb-2">Línea de Atención 2</span>
+                                <div class="flex flex-wrap gap-2 items-center">
+                                    <a id="wa-btn-2" href="#" target="_blank" class="flex-1 text-center bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5 transition">
+                                        <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp
+                                    </a>
+                                    <a id="phone-btn-2" href="#" class="flex-1 text-center bg-sky-600 hover:bg-sky-700 text-white px-3 py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5 transition">
+                                        <i class="fa-solid fa-phone text-xs"></i> Llamar
+                                    </a>
+                                </div>
+                                <span class="block text-[11px] text-slate-500 mt-2 text-center" id="display-number-label2">452 172 6468</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-slate-100 flex items-center gap-4">
+                        <img src="https://placehold.co/100x100/e0f2fe/0c4a6e?text=Depto+102" alt="Anfitrión" class="w-12 h-12 rounded-full object-cover border border-ocean-200">
+                        <div>
+                            <span class="font-bold text-slate-800 block text-sm">Anfitrión Departamento 102</span>
+                            <span class="text-xs text-slate-400">Atención inmediata y personalizada</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dynamic Booking Interactive Widget -->
+                <div class="lg:col-span-7 bg-white p-8 rounded-2xl shadow-xl border border-slate-100">
+                    <h3 class="font-serif text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                        <i class="fa-regular fa-calendar-days text-sand-600"></i> Cotizar Tu Estancia
+                    </h3>
+                    
+                    <form onsubmit="handleQuoteSubmit(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-medium text-slate-500 mb-1">Nombre del Solicitante</label>
+                                <input type="text" id="booking-name" required placeholder="Ej. Carlos Martínez" class="w-full text-sm p-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-ocean-600 bg-slate-50">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-500 mb-1">Número de Invitados</label>
+                                <select id="booking-guests" class="w-full text-sm p-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-ocean-600 bg-slate-50">
+                                    <option value="1">1 Persona</option>
+                                    <option value="2">2 Personas</option>
+                                    <option value="3">3 Personas</option>
+                                    <option value="4" selected>4 Personas</option>
+                                    <option value="5">5 Personas</option>
+                                    <option value="6">6 Personas (Máx)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-medium text-slate-500 mb-1">Fecha de Llegada (Check-In)</label>
+                                <input type="date" id="booking-checkin" required class="w-full text-sm p-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-ocean-600 bg-slate-50">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-500 mb-1">Fecha de Salida (Check-Out)</label>
+                                <input type="date" id="booking-checkout" required class="w-full text-sm p-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-ocean-600 bg-slate-50">
+                            </div>
+                        </div>
+
+                        <!-- Choose target Agent dynamically -->
+                        <div>
+                            <label class="block text-xs font-medium text-slate-500 mb-1">Enviar cotización a:</label>
+                            <select id="booking-agent-select" class="w-full text-sm p-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-ocean-600 bg-slate-50">
+                                <option value="1" selected>Línea 1 (Terminación 2631)</option>
+                                <option value="2">Línea 2 (Terminación 6468)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-medium text-slate-500 mb-1">Mensaje o pregunta especial (Opcional)</label>
+                            <textarea id="booking-message" rows="3" placeholder="Ej. ¿Cuentan con espacio de estacionamiento?, ¿Se permiten visitas?..." class="w-full text-sm p-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-ocean-600 bg-slate-50"></textarea>
+                        </div>
+
+                        <div class="p-4 bg-emerald-50 rounded-xl border border-emerald-100 flex items-start gap-3 mt-4">
+                            <i class="fa-solid fa-circle-info text-emerald-600 mt-1"></i>
+                            <p class="text-xs text-emerald-800 leading-relaxed font-light">
+                                Al hacer clic en <strong>Enviar Reserva por WhatsApp</strong>, se abrirá tu aplicación con un mensaje estructurado para agilizar tu trámite de forma inmediata.
+                            </p>
+                        </div>
+
+                        <button type="submit" class="w-full mt-6 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-lg py-4 rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/20 hover:shadow-emerald-600/35">
+                            <i class="fa-brands fa-whatsapp text-xl"></i> Enviar Reserva por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Host Configuration Modal -->
+    <div id="config-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl relative">
+            <button onclick="toggleConfigModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h4 class="font-serif text-xl font-bold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-gear text-ocean-600"></i> Configurar Contactos
+            </h4>
+            <p class="text-xs text-slate-500 mb-6">Configura tus teléfonos reales con código de país para que tus huéspedes puedan contactarte directamente.</p>
+            
+            <div class="space-y-4">
+                <div>
+                    <span class="block text-xs font-bold text-slate-700 mb-2">Línea de Atención 1</span>
+                    <div class="grid grid-cols-2 gap-2">
+                        <input type="text" id="config-whatsapp1" placeholder="WhatsApp (ej. 524521792631)" class="text-xs p-3 rounded-lg border border-slate-200">
+                        <input type="text" id="config-phone1" placeholder="Número Visible (ej. 452 179 2631)" class="text-xs p-3 rounded-lg border border-slate-200">
+                    </div>
+                </div>
+
+                <div>
+                    <span class="block text-xs font-bold text-slate-700 mb-2">Línea de Atención 2</span>
+                    <div class="grid grid-cols-2 gap-2">
+                        <input type="text" id="config-whatsapp2" placeholder="WhatsApp (ej. 524521726468)" class="text-xs p-3 rounded-lg border border-slate-200">
+                        <input type="text" id="config-phone2" placeholder="Número Visible (ej. 452 172 6468)" class="text-xs p-3 rounded-lg border border-slate-200">
+                    </div>
+                </div>
+                
+                <button onclick="saveConfig()" class="w-full bg-ocean-600 hover:bg-ocean-700 text-white font-bold py-3 rounded-lg transition mt-4 text-sm">
+                    Guardar Configuración
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+            <p class="font-serif font-bold text-lg text-white">Departamento 102 Tizate Residences</p>
+            <p class="text-xs max-w-md mx-auto">Av. El Tizate 5 El Tizate, 63734 Cruz de Huanacaxtle, Nay.</p>
+            <div class="flex justify-center gap-4 text-sm mt-2">
+                <a href="#inicio" class="hover:text-white transition">Inicio</a>
+                <a href="#detalles" class="hover:text-white transition">Detalles</a>
+                <a href="#galeria" class="hover:text-white transition">Galería</a>
+                <a href="#opiniones" class="hover:text-white transition">Opiniones</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Javascript Program Logic -->
+    <script>
+        // Global State (In-Memory persistence during page session with updated real photos)
+        const state = {
+            contact: {
+                whatsapp1: "524521792631",
+                phone1: "452 179 2631",
+                whatsapp2: "524521726468",
+                phone2: "452 172 6468"
+            },
+            photos: [
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (4)_2.jpeg",
+                    caption: "Cocina moderna con barra de cuarzo y equipamiento de alta gama."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (3)_2.jpeg",
+                    caption: "Habitación acogedora con diseño minimalista."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (2)_2.jpeg",
+                    caption: "Detalle de la habitación y ambiente relajado."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (1)_2.jpeg",
+                    caption: "Amplia área de estar y comedor integrada."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM_2.jpeg",
+                    caption: "Vista detallada del comedor y cocina."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.46 PM (2)_2.jpeg",
+                    caption: "Habitación principal con decoración artesanal."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.46 PM (1)_2.jpeg",
+                    caption: "Sala con arte decorativo en pared."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.46 PM_2.jpeg",
+                    caption: "Espacio abierto con excelente iluminación natural."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (2).jpeg",
+                    caption: "Fachada exterior del complejo residencial Tizate Residences con diseño arquitectónico moderno."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (1).jpeg",
+                    caption: "Área de alberca en el rooftop con bar integrado y zona de descanso con sombra."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM.jpeg",
+                    caption: "Infinity pool en el rooftop con vistas espectaculares al mar."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (12).jpeg",
+                    caption: "Zona de camastros y descanso en el rooftop, ideal para tomar el sol."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (11).jpeg",
+                    caption: "Áreas comunes con arte escultural que embellece los senderos de entrada."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (10).jpeg",
+                    caption: "Vista de la alberca infinita con el mar de fondo."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (9).jpeg",
+                    caption: "Habitación principal con clóset de madera, televisión y persianas de privacidad."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (8).jpeg",
+                    caption: "Detalle de la cabecera artesanal en madera con diseño geométrico y burós flotantes."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (7).jpeg",
+                    caption: "Centro de lavado Mabe de alta eficiencia instalado en el departamento."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (6)_2.jpeg",
+                    caption: "Habitación con acceso directo a terraza y vista a los jardines privados."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.46 PM.jpeg",
+                    caption: "Sala de estar principal del Departamento 102 con modernos platos de pared artesanales y elegante barra integrada."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.46 PM (1).jpeg",
+                    caption: "Impecable área social con barra desayunadora de cuarzo blanco, cocina gourmet y comedor contemporáneo."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.46 PM (2).jpeg",
+                    caption: "Acogedora habitación con cabecera de madera estriada y blancos premium para un descanso absoluto."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM.jpeg",
+                    caption: "Comedor de madera fina con capacidad para 6 personas, sillas tejidas modernas y vista al área común."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (1).jpeg",
+                    caption: "Diseño abierto que integra la cocina, comedor y estancia, ideal para compartir momentos únicos."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (2).jpeg",
+                    caption: "Elegante recámara secundaria con clósets amplios, TV de pantalla plana y acabados minimalistas."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (3).jpeg",
+                    caption: "Cocina integral totalmente equipada con refrigerador de gran capacidad, microondas, horno y campana de extracción de alta gama."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (4).jpeg",
+                    caption: "Habitación principal con cabecera de madera natural tallada, tapicería decorativa artesanal y burós flotantes."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (5).jpeg",
+                    caption: "Espectacular ventanal de piso a techo en la recámara principal con vista directa a las áreas verdes del complejo."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.47 PM (6).jpeg",
+                    caption: "Vista del vestíbulo de acceso y detalles de iluminación led indirecta para una atmósfera cálida."
+                },
+                {
+                    url: "residences-vallarta-ub2_3.jpg",
+                    caption: "Vista satelital de la ubicación privilegiada de Tizate Residences en Cruz de Huanacaxtle."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.49 PM.jpeg",
+                    caption: "Cómoda silla colgante en el balcón privado con protección para relajarse."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.49 PM (1).jpeg",
+                    caption: "Área de descanso en balcón con dos sillas y mesa auxiliar."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.49 PM (2).jpeg",
+                    caption: "Vista panorámica al mar desde los jardines del complejo."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.49 PM (3).jpeg",
+                    caption: "Alberca y área de descanso con camastros y sombrillas."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.49 PM (4).jpeg",
+                    caption: "Área de comedor exterior y terraza con vista al mar."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.49 PM (5).jpeg",
+                    caption: "Gimnasio moderno equipado con vista a los jardines y bahía."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.49 PM (6).jpeg",
+                    caption: "Salón decorado con arte costero y mesas para convivir."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.49 PM (7).jpeg",
+                    caption: "Bar exterior y terraza con abundante vegetación."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.49 PM (8).jpeg",
+                    caption: "Sala de juegos equipada con mesas de ping pong."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (12).jpeg",
+                    caption: "Elegante área común con barra, iluminación cálida y ventanales panorámicos."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (11).jpeg",
+                    caption: "Área de juegos con mesas de ping pong y cómoda sala de estar."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (10).jpeg",
+                    caption: "Impresionante alberca infinita frente al mar rodeada de palmeras."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (9).jpeg",
+                    caption: "Gimnasio de última generación equipado con bicicletas fijas y elípticas."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (8).jpeg",
+                    caption: "Zona de pesas y máquinas de resistencia en el gimnasio del complejo."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (7).jpeg",
+                    caption: "Amplio espacio de entrenamiento en el gimnasio con vista al entorno natural."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (6).jpeg",
+                    caption: "Baño de vapor moderno con azulejos detallados y vidrio templado."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (5).jpeg",
+                    caption: "Sauna con acabados de madera natural para un descanso total."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (4).jpeg",
+                    caption: "Lobby sofisticado con armarios de diseño y amplios ventanales."
+                },
+                {
+                    url: "WhatsApp Image 2026-06-03 at 5.12.48 PM (3).jpeg",
+                    caption: "Espaciosa recepción y sala de espera decorada con mobiliario contemporáneo."
+                }
+            ],
+            reviews: [
+                {
+                    name: "Familia García (Huéspedes)",
+                    rating: 5,
+                    comment: "¡Una opción extraordinaria para vacacionar! La vista a la bahía es increíble, los acabados del Departamento 102 son súper modernos y las instalaciones de la alberca infinita son excelentes. Lo recomiendo muchísimo.",
+                    date: "Hace 1 semana"
+                },
+                {
+                    name: "Lorena Mendez (Huéspedes)",
+                    rating: 5,
+                    comment: "Vistas hermosas desde el balcón del Departamento 102, la alberca infinita está increíble y las habitaciones son amplias y muy cómodas. Un lugar sumamente relajante.",
+                    date: "Hace 2 semanas"
+                },
+                {
+                    name: "Rodrigo Solis (Visitante)",
+                    rating: 4,
+                    comment: "Solo fui de visita con unos amigos que se hospedaron en el Departamento 102. Los acabados de madera, la cocina moderna de cuarzo y el sistema de aire acondicionado son de primera clase.",
+                    date: "Hace un mes"
+                }
+            ],
+            userRatingPicker: 5
+        };
+
+        window.onload = function() {
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            
+            const futureDate = new Date(tomorrow);
+            futureDate.setDate(futureDate.getDate() + 4);
+
+            document.getElementById('booking-checkin').value = tomorrow.toISOString().split('T')[0];
+            document.getElementById('booking-checkout').value = futureDate.toISOString().split('T')[0];
+
+            renderPhotos();
+            renderReviews();
+            updateContactVisuals();
+            
+            document.getElementById('config-whatsapp1').value = state.contact.whatsapp1;
+            document.getElementById('config-phone1').value = state.contact.phone1;
+            document.getElementById('config-whatsapp2').value = state.contact.whatsapp2;
+            document.getElementById('config-phone2').value = state.contact.phone2;
+        };
+
+        function renderPhotos() {
+            const gallery = document.getElementById('gallery-container');
+            gallery.innerHTML = '';
+            
+            state.photos.forEach((photo, idx) => {
+                const item = document.createElement('div');
+                item.className = "gallery-card group relative overflow-hidden rounded-2xl shadow-md bg-slate-200 aspect-video cursor-pointer border border-ocean-100 transition duration-300";
+                
+                item.innerHTML = `
+                    <div onclick="openLightbox('${photo.url}', '${photo.caption.replace(/'/g, "\\'")}')" class="w-full h-full">
+                        <img src="${photo.url}" alt="${photo.caption}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="handleImageError(this)">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
+                            <p class="text-white text-xs line-clamp-2">${photo.caption}</p>
+                        </div>
+                    </div>
+                `;
+                gallery.appendChild(item);
+            });
+        }
+
+        function handleImageError(imgElement) {
+            // Oculta suavemente el cuadro si la ruta no carga, manteniendo el mosaico perfecto
+            const card = imgElement.closest('.gallery-card');
+            if (card) {
+                card.style.display = 'none';
+            }
+        }
+
+        function setRatingPicker(stars) {
+            state.userRatingPicker = stars;
+            const container = document.getElementById('rating-stars-picker');
+            const label = document.getElementById('rating-picker-value');
+            
+            const messages = {
+                1: "Malo (1/5)",
+                2: "Regular (2/5)",
+                3: "Bueno (3/5)",
+                4: "Muy bueno (4/5)",
+                5: "Excelente (5/5)"
+            };
+
+            label.innerText = messages[stars];
+            
+            const icons = container.querySelectorAll('i');
+            icons.forEach((icon, index) => {
+                if (index < stars) {
+                    icon.className = "fa-solid fa-star text-amber-400";
+                } else {
+                    icon.className = "fa-regular fa-star text-slate-300";
+                }
+            });
+            document.getElementById('review-rating').value = stars;
+        }
+
+        function renderReviews() {
+            const container = document.getElementById('reviews-list-container');
+            container.innerHTML = '';
+
+            const totalRating = state.reviews.reduce((acc, curr) => acc + curr.rating, 0);
+            const reviewsCountTotal = 105 + state.reviews.length;
+            const finalScore = ((4.6 * 108 + totalRating) / (108 + state.reviews.length)).toFixed(1);
+
+            document.getElementById('avg-score-big').innerText = finalScore;
+            document.getElementById('reviews-count-big').innerText = reviewsCountTotal;
+            
+            const starsContainer = document.getElementById('avg-stars-container');
+            starsContainer.innerHTML = '';
+            const wholeStars = Math.floor(finalScore);
+            for (let i = 0; i < 5; i++) {
+                if (i < wholeStars) {
+                    starsContainer.innerHTML += '<i class="fa-solid fa-star"></i>';
+                } else {
+                    starsContainer.innerHTML += '<i class="fa-regular fa-star"></i>';
+                }
+            }
+
+            state.reviews.forEach(review => {
+                let starsHTML = '';
+                for (let i = 0; i < 5; i++) {
+                    if (i < review.rating) {
+                        starsHTML += '<i class="fa-solid fa-star text-amber-400 text-xs"></i>';
+                    } else {
+                        starsHTML += '<i class="fa-regular fa-star text-slate-200 text-xs"></i>';
+                    }
+                }
+
+                const card = document.createElement('div');
+                card.className = "bg-white p-6 rounded-2xl shadow-sm border border-slate-100 space-y-3 transition hover:shadow-md";
+                card.innerHTML = `
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 font-bold text-sm">
+                                ${review.name.charAt(0).toUpperCase()}
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-slate-900 text-sm">${review.name}</h4>
+                                <div class="flex gap-1 mt-0.5">${starsHTML}</div>
+                            </div>
+                        </div>
+                        <span class="text-xs text-slate-400 font-medium">${review.date}</span>
+                    </div>
+                    <p class="text-sm text-slate-600 leading-relaxed font-light">"${review.comment}"</p>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function submitReview(event) {
+            event.preventDefault();
+            const name = document.getElementById('review-name').value;
+            const comment = document.getElementById('review-comment').value;
+            const rating = parseInt(document.getElementById('review-rating').value);
+
+            state.reviews.unshift({
+                name: name,
+                rating: rating,
+                comment: comment,
+                date: "Hoy mismo"
+            });
+
+            renderReviews();
+            document.getElementById('add-review-form').reset();
+            setRatingPicker(5);
+            showToast("¡Muchas gracias! Tu opinión ha sido publicada.");
+        }
+
+        function handleQuoteSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('booking-name').value;
+            const guests = document.getElementById('booking-guests').value;
+            const checkin = document.getElementById('booking-checkin').value;
+            const checkout = document.getElementById('booking-checkout').value;
+            const comment = document.getElementById('booking-message').value;
+            const chosenAgent = document.getElementById('booking-agent-select').value;
+
+            const targetWhatsapp = chosenAgent === "1" ? state.contact.whatsapp1 : state.contact.whatsapp2;
+
+            const baseMessage = `¡Hola! Me gustaría cotizar mi estancia en el *Departamento 102 Tizate Residences*.%0A%0A` +
+                                `*Nombre:* ${encodeURIComponent(name)}%0A` +
+                                `*Huéspedes:* ${encodeURIComponent(guests)}%0A` +
+                                `*Fecha Entrada:* ${encodeURIComponent(checkin)}%0A` +
+                                `*Fecha Salida:* ${encodeURIComponent(checkout)}%0A` +
+                                `*Mensaje Especial:* ${encodeURIComponent(comment || "Ninguno")}`;
+
+            const whatsappURL = `https://wa.me/${targetWhatsapp}?text=${baseMessage}`;
+            window.open(whatsappURL, '_blank');
+            showToast("Redireccionando a WhatsApp...");
+        }
+
+        function openLightbox(url, caption) {
+            document.getElementById('lightbox-img').src = url;
+            document.getElementById('lightbox-caption').innerText = caption;
+            document.getElementById('lightbox').classList.remove('hidden');
+            document.getElementById('lightbox').classList.add('flex');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('flex');
+            document.getElementById('lightbox').classList.add('hidden');
+        }
+
+        function updateContactVisuals() {
+            // Line 1 Update
+            const waBtn1 = document.getElementById('wa-btn-1');
+            const phoneBtn1 = document.getElementById('phone-btn-1');
+            const labelPhone1 = document.getElementById('label-display-phone1');
+            const lblNum1 = document.getElementById('display-number-label1');
+
+            waBtn1.href = `https://wa.me/${state.contact.whatsapp1}`;
+            phoneBtn1.href = `tel:${state.contact.phone1.replace(/\s+/g, '')}`;
+            labelPhone1.innerText = state.contact.phone1;
+            lblNum1.innerText = state.contact.phone1;
+
+            // Line 2 Update
+            const waBtn2 = document.getElementById('wa-btn-2');
+            const phoneBtn2 = document.getElementById('phone-btn-2');
+            const labelPhone2 = document.getElementById('label-display-phone2');
+            const lblNum2 = document.getElementById('display-number-label2');
+
+            waBtn2.href = `https://wa.me/${state.contact.whatsapp2}`;
+            phoneBtn2.href = `tel:${state.contact.phone2.replace(/\s+/g, '')}`;
+            labelPhone2.innerText = state.contact.phone2;
+            lblNum2.innerText = state.contact.phone2;
+        }
+
+        function toggleConfigModal() {
+            const modal = document.getElementById('config-modal');
+            modal.classList.toggle('hidden');
+            modal.classList.toggle('flex');
+        }
+
+        function saveConfig() {
+            const rawWa1 = document.getElementById('config-whatsapp1').value.trim();
+            const rawPhone1 = document.getElementById('config-phone1').value.trim();
+            const rawWa2 = document.getElementById('config-whatsapp2').value.trim();
+            const rawPhone2 = document.getElementById('config-phone2').value.trim();
+
+            if (!rawWa1 || !rawPhone1 || !rawWa2 || !rawPhone2) {
+                showToast("Por favor ingresa valores válidos en todas las líneas");
+                return;
+            }
+
+            state.contact.whatsapp1 = rawWa1;
+            state.contact.phone1 = rawPhone1;
+            state.contact.whatsapp2 = rawWa2;
+            state.contact.phone2 = rawPhone2;
+
+            updateContactVisuals();
+            toggleConfigModal();
+            showToast("Contactos actualizados correctamente");
+        }
+
+        function showToast(text) {
+            const activeToasts = document.querySelectorAll('.dynamic-toast-item');
+            activeToasts.forEach(t => t.remove());
+
+            const toastElement = document.createElement('div');
+            toastElement.className = "dynamic-toast-item fixed bottom-6 left-1/2 -translate-x-1/2 z-50 glassmorphism text-slate-900 px-6 py-3.5 rounded-full shadow-lg border border-emerald-100 flex items-center gap-2 text-sm font-medium transition-all duration-500 opacity-0 transform translate-y-2";
+            toastElement.innerHTML = `
+                <i class="fa-solid fa-circle-check text-emerald-600 text-lg"></i>
+                <span>${text}</span>
+            `;
+
+            document.body.appendChild(toastElement);
+
+            setTimeout(() => {
+                toastElement.classList.remove('opacity-0', 'translate-y-2');
+            }, 50);
+
+            setTimeout(() => {
+                toastElement.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => {
+                    toastElement.remove();
+                }, 500);
+            }, 3500);
+        }
+    </script>
+</body>
+</html>
